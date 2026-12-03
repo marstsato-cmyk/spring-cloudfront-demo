@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: spring-cloudfront-demo
+    runtime: java
+    buildCommand: ./mvnw package
+    startCommand: java -jar target/*.jar
